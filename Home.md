@@ -6,3 +6,11 @@
 * Сортировка массива методом бинарных вставок
 * В случае ошибки вывод соответствующего сообщения
 * Отображение всех изменений в окнах вывода
+## Диаграмма вариантов использования
+![image](https://user-images.githubusercontent.com/77574632/176199588-9b8ff566-d7b2-45f2-95fe-344b63b7c2bc.png)
+## Диаграмма классов
+![image](https://user-images.githubusercontent.com/77574632/176199666-6967cd6e-8ba1-4b9b-96d4-38ae33af94f2.png)
+## Диаграмма компонентов
+![image](https://user-images.githubusercontent.com/77574632/176199756-dbdbc1e1-1133-4d1c-8830-adec8c05d02d.png)
+## Диаграмма деятельности
+![image](https://user-images.githubusercontent.com/77574632/176199822-7c3084b4-39ea-4db0-81c0-3bc06fe57651.png)
