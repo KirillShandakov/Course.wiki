@@ -806,3 +806,13 @@ ID | Исходные данные | Цель | Описание | Ожидае�
 </body>
 
 </html>
+
+## Рисунок 1
+![image](https://user-images.githubusercontent.com/77574632/176202071-4d2510d2-b6a6-49ec-93a7-802ddceab4d0.png)
+
+## Рисунок 2
+![image](https://user-images.githubusercontent.com/77574632/176202203-e8f5935d-cbfa-4fd3-b2be-3626f7f6f3d9.png)
+
+## Рисунок 3
+![image](https://user-images.githubusercontent.com/77574632/176202252-06fce96c-ba1d-4876-8ce6-24846f074a89.png)
+
