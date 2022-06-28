@@ -1578,3 +1578,11 @@ ID | Исходные данные | Цель | Описание | Ожидае�
 
 </html>
 
+### Рисунок 4
+
+![image](https://user-images.githubusercontent.com/77574632/176203932-237e2863-2084-4f76-b57a-a2b20c198f9a.png)
+
+### Рисунок 5
+
+![image](https://user-images.githubusercontent.com/77574632/176204000-1fec22b8-f805-4272-9101-858d5a5c0ad5.png)
+
