@@ -36,7 +36,7 @@
 
 Используется для проектирования пользовательского интерфейса.
 
-JavaFX
+## JavaFX
 
 ![image](https://user-images.githubusercontent.com/77574632/176200769-39c9f419-11fc-4f6a-8b00-7e9637f96419.png)
 
