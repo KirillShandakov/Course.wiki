@@ -1447,7 +1447,6 @@ href="file:///C:\Users\asdfr\AppData\Local\Temp\msohtmlclip1\01\clip_colorscheme
    Name="List Table 7 Colorful Accent 6"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -1511,7 +1510,6 @@ p.TableParagraph, li.TableParagraph, div.TableParagraph
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
